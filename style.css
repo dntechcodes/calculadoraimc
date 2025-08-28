@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        padding: 30px;
+        background-color: #f0f2f5;
+        font-family: 'Roboto', sans-serif;
+    }
+
+    /* Título */
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+fonte-titulo {
+  font-family: 'Audiowide', monospace;
+}
+
+
+    form {
+        border: solid black 2px;
+        padding: 20px;
+        margin-bottom: 20px;
+         /* Adborder-radius: 20px; /* Arredondamento das bordas */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidade */
+    max-width: 500px; /* Limita a largura */
+    margin: 0 auto 20px auto; /* Centraliza horizontalmente e espaça abaixo */
+    background-color: #f9f9f9; /* Fundo mais suave */
+
+    }
+
+    h1 {
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    p {
+        text-align: center;
+    }
+
+    .fonte-titulo {
+        font-family: 'Audiowide', monospace;
+    }
+
+    input, label {
+        font-family: "Roboto", sans-serif;
+    }
+
+    .botao-imc {
+        font-size: 1rem;
+        padding: 4px 10px;
+        border-radius: 15px;
+        background-color: black;
+        color: white;
+        border: none;
+        transition: background-color 0.3s ease;
+    }
+
+    form .d-flex {
+        display: flex;
+        justify-content: space-between;
+    }
+    
+
+  
